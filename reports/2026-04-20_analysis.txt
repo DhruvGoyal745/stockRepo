@@ -1,0 +1,529 @@
+============================================================
+STOCK MARKET ANALYSIS REPORT — INDIAN MARKETS (NSE)
+Date: 2026-04-20 12:01
+Market Conditions: India VIX normal (17.2)
+============================================================
+
+--- TOP PICKS (Ranked by Composite Score) ---
+
+1. ICICIBANK.NS — ICICI Bank Limited
+   Composite: 75.3/100 | Tech: 80/100 | Fund: 76/100 | Sent: 66/100
+   CMP: Rs.1373.0 | Sector: Banking
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=26, +DI > -DI)
+   - Support: Rs.1,305.1 | Resistance: Rs.1,488.5
+
+   Fundamental View:
+   - P/E 18.7 (fairly valued)
+   - PEG 0.53 (undervalued vs growth)
+   - ROE 16.4% (good)
+   - Net margin 24.9% (healthy)
+
+   Sentiment:
+   - Analyst consensus: Buy (95% bullish)
+   - Analyst target ₹1,658 (+21% upside)
+
+   Action: BUY
+   Entry Zone: Rs.1,345.5 - Rs.1,386.7
+   Target: Rs.1,510.3 (10% upside)
+   Stop Loss: Rs.1,304.3 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 18.7 (fairly valued). Analyst consensus: Buy (95% bullish).
+
+------------------------------------------------------------
+
+2. KOTAKBANK.NS — Kotak Mahindra Bank Limited
+   Composite: 75.2/100 | Tech: 83/100 | Fund: 71/100 | Sent: 66/100
+   CMP: Rs.382.65 | Sector: Banking
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=25, +DI > -DI)
+   - Support: Rs.376.4 | Resistance: Rs.459.9
+
+   Fundamental View:
+   - P/E 20.2 (fairly valued)
+   - PEG 0.94 (undervalued vs growth)
+   - Net margin 24.6% (healthy)
+   - Revenue growth 24% YoY (strong)
+
+   Sentiment:
+   - Analyst consensus: Buy (64% bullish)
+   - Analyst target ₹468 (+22% upside)
+
+   Action: BUY
+   Entry Zone: Rs.375.0 - Rs.386.5
+   Target: Rs.420.9 (10% upside)
+   Stop Loss: Rs.363.5 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 20.2 (fairly valued). Analyst consensus: Buy (64% bullish).
+
+------------------------------------------------------------
+
+3. LICI.NS — Life Insurance Corporation of India
+   Composite: 72.8/100 | Tech: 83/100 | Fund: 63/100 | Sent: 66/100
+   CMP: Rs.829.9 | Sector: Financial Services
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=25, +DI > -DI)
+   - Support: Rs.799.8 | Resistance: Rs.967.2
+
+   Fundamental View:
+   - P/E 9.9 (attractively valued)
+   - Revenue growth 16% YoY
+
+   Sentiment:
+   - Analyst consensus: Buy (82% bullish)
+   - Analyst target ₹1,049 (+26% upside)
+
+   Action: BUY
+   Entry Zone: Rs.813.3 - Rs.838.2
+   Target: Rs.912.9 (10% upside)
+   Stop Loss: Rs.788.4 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 9.9 (attractively valued). Analyst consensus: Buy (82% bullish).
+
+------------------------------------------------------------
+
+4. TRENT.NS — Trent Limited
+   Composite: 72.6/100 | Tech: 96/100 | Fund: 52/100 | Sent: 55/100
+   CMP: Rs.4171.2 | Sector: Consumer Cyclical
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=30, +DI > -DI)
+   - Support: Rs.3,830.4 | Resistance: Rs.6,261.0
+
+   Fundamental View:
+   - P/E 90.7 (expensive)
+   - P/B 24.3 (elevated)
+   - Revenue growth 15% YoY
+   - Low debt (D/E=0.38)
+
+   Sentiment:
+   - Analyst consensus: Mixed (60% bullish)
+   - Analyst target ₹4,563 (+9% upside)
+
+   Action: BUY
+   Entry Zone: Rs.4,087.8 - Rs.4,212.9
+   Target: Rs.4,588.3 (10% upside)
+   Stop Loss: Rs.3,962.6 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 90.7 (expensive). Analyst consensus: Mixed (60% bullish).
+
+------------------------------------------------------------
+
+5. MPHASIS.NS — Mphasis Limited
+   Composite: 72.3/100 | Tech: 83/100 | Fund: 64/100 | Sent: 63/100
+   CMP: Rs.2434.0 | Sector: Technology
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=26, +DI > -DI)
+   - Support: Rs.2,303.5 | Resistance: Rs.3,037.2
+
+   Fundamental View:
+   - P/E 25.8 (premium)
+   - ROE 18.7% (good)
+   - Revenue growth 12% YoY
+   - Low debt (D/E=0.24)
+
+   Sentiment:
+   - Analyst consensus: Buy (74% bullish)
+   - Analyst target ₹2,717 (+12% upside)
+
+   Action: BUY
+   Entry Zone: Rs.2,385.3 - Rs.2,458.3
+   Target: Rs.2,677.4 (10% upside)
+   Stop Loss: Rs.2,312.3 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 25.8 (premium). Analyst consensus: Buy (74% bullish).
+
+------------------------------------------------------------
+
+6. ICICIGI.NS — ICICI Lombard General Insurance Company Limited
+   Composite: 71.8/100 | Tech: 88/100 | Fund: 55/100 | Sent: 63/100
+   CMP: Rs.1875.3 | Sector: Financial Services
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=27, +DI > -DI)
+   - Support: Rs.1,809.5 | Resistance: Rs.2,064.9
+
+   Fundamental View:
+   - P/E 34.3 (premium)
+   - P/B 5.4 (elevated)
+   - ROE 17.9% (good)
+   - Revenue growth 12% YoY
+   - [RED FLAG] Current ratio 0.28 (liquidity risk)
+
+   Sentiment:
+   - Analyst consensus: Buy (65% bullish)
+   - Analyst target ₹2,125 (+13% upside)
+
+   Action: BUY
+   Entry Zone: Rs.1,837.8 - Rs.1,894.1
+   Target: Rs.2,062.8 (10% upside)
+   Stop Loss: Rs.1,781.5 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 34.3 (premium). Analyst consensus: Buy (65% bullish).
+
+------------------------------------------------------------
+
+7. HAL.NS — Hindustan Aeronautics Limited
+   Composite: 71.8/100 | Tech: 86/100 | Fund: 58/100 | Sent: 63/100
+   CMP: Rs.4350.7 | Sector: Defence
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=29, +DI > -DI)
+   - Support: Rs.4,025.1 | Resistance: Rs.5,105.2
+
+   Fundamental View:
+   - P/E 32.7 (premium)
+   - P/B 7.8 (elevated)
+   - Net margin 27.1% (healthy)
+   - Revenue growth 11% YoY
+
+   Sentiment:
+   - Analyst consensus: Buy (80% bullish)
+   - Analyst target ₹5,107 (+17% upside)
+
+   Action: BUY
+   Entry Zone: Rs.4,263.7 - Rs.4,394.2
+   Target: Rs.4,785.8 (10% upside)
+   Stop Loss: Rs.4,133.2 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 32.7 (premium). Analyst consensus: Buy (80% bullish).
+
+------------------------------------------------------------
+
+8. SUZLON.NS — Suzlon Energy Limited
+   Composite: 71.8/100 | Tech: 81/100 | Fund: 63/100 | Sent: 66/100
+   CMP: Rs.52.36 | Sector: Renewable Energy
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=29, +DI > -DI)
+   - Support: Rs.45.4 | Resistance: Rs.74.3
+
+   Fundamental View:
+   - P/E 22.2 (fairly valued)
+   - PEG 0.35 (undervalued vs growth)
+   - P/B 9.2 (elevated)
+   - Net margin 21.6% (healthy)
+   - [RED FLAG] High debt (D/E=5.05)
+
+   Sentiment:
+   - Analyst consensus: Buy (100% bullish)
+   - Analyst target ₹64 (+21% upside)
+
+   Action: BUY
+   Entry Zone: Rs.51.3 - Rs.52.9
+   Target: Rs.57.6 (10% upside)
+   Stop Loss: Rs.49.7 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 22.2 (fairly valued). Analyst consensus: Buy (100% bullish).
+
+------------------------------------------------------------
+
+9. ADANIENT.NS — Adani Enterprises Limited
+   Composite: 71.5/100 | Tech: 86/100 | Fund: 57/100 | Sent: 63/100
+   CMP: Rs.2227.0 | Sector: Energy
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=32, +DI > -DI)
+   - Support: Rs.2,047.5 | Resistance: Rs.2,695.0
+
+   Fundamental View:
+   - P/E 20.1 (fairly valued)
+
+   Sentiment:
+   - Analyst consensus: Buy (100% bullish)
+   - Analyst target ₹2,615 (+17% upside)
+
+   Action: BUY
+   Entry Zone: Rs.2,182.5 - Rs.2,249.3
+   Target: Rs.2,449.7 (10% upside)
+   Stop Loss: Rs.2,115.7 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 20.1 (fairly valued). Analyst consensus: Buy (100% bullish).
+
+------------------------------------------------------------
+
+10. LUPIN.NS — Lupin Limited
+   Composite: 71.5/100 | Tech: 81/100 | Fund: 67/100 | Sent: 60/100
+   CMP: Rs.2335.1 | Sector: Healthcare
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price above 200-SMA
+   - MACD histogram positive
+   - RSI healthy (57)
+   - Support: Rs.2,310.9 | Resistance: Rs.2,377.6
+
+   Fundamental View:
+   - P/E 23.0 (fairly valued)
+   - P/B 5.4 (elevated)
+   - Net margin 17.8% (healthy)
+   - Revenue growth 24% YoY (strong)
+
+   Sentiment:
+   - Analyst consensus: Buy (70% bullish)
+   - Analyst target ₹2,424 (+4% upside)
+
+   Action: BUY
+   Entry Zone: Rs.2,288.4 - Rs.2,358.5
+   Target: Rs.2,568.6 (10% upside)
+   Stop Loss: Rs.2,218.3 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 23.0 (fairly valued). Analyst consensus: Buy (70% bullish).
+
+------------------------------------------------------------
+
+11. COFORGE.NS — Coforge Limited
+   Composite: 71.2/100 | Tech: 83/100 | Fund: 58/100 | Sent: 66/100
+   CMP: Rs.1301.0 | Sector: Technology
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=28, +DI > -DI)
+   - Support: Rs.1,232.8 | Resistance: Rs.1,985.0
+
+   Fundamental View:
+   - P/E 38.9 (premium)
+   - P/B 6.3 (elevated)
+   - Revenue growth 26% YoY (strong)
+   - Low debt (D/E=0.11)
+
+   Sentiment:
+   - Analyst consensus: Buy (79% bullish)
+   - Analyst target ₹1,678 (+29% upside)
+
+   Action: BUY
+   Entry Zone: Rs.1,275.0 - Rs.1,314.0
+   Target: Rs.1,431.1 (10% upside)
+   Stop Loss: Rs.1,236.0 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 38.9 (premium). Analyst consensus: Buy (79% bullish).
+
+------------------------------------------------------------
+
+12. ULTRACEMCO.NS — UltraTech Cement Limited
+   Composite: 71.1/100 | Tech: 83/100 | Fund: 60/100 | Sent: 63/100
+   CMP: Rs.11877.0 | Sector: Basic Materials
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=29, +DI > -DI)
+   - Support: Rs.11,473.0 | Resistance: Rs.13,110.0
+
+   Fundamental View:
+   - P/E 45.6 (expensive)
+   - PEG 1.22 (fair)
+   - Revenue growth 27% YoY (strong)
+   - Low debt (D/E=0.33)
+
+   Sentiment:
+   - Analyst consensus: Buy (85% bullish)
+   - Analyst target ₹13,653 (+15% upside)
+
+   Action: BUY
+   Entry Zone: Rs.11,639.5 - Rs.11,995.8
+   Target: Rs.13,064.7 (10% upside)
+   Stop Loss: Rs.11,283.1 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 45.6 (expensive). Analyst consensus: Buy (85% bullish).
+
+------------------------------------------------------------
+
+13. OFSS.NS — Oracle Financial Services Software Limited
+   Composite: 70.3/100 | Tech: 71/100 | Fund: 73/100 | Sent: 66/100
+   CMP: Rs.7982.5 | Sector: Technology
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=29, +DI > -DI)
+   - Support: Rs.7,217.5 | Resistance: Rs.9,798.1
+
+   Fundamental View:
+   - P/E 28.5 (premium)
+   - P/B 10.1 (elevated)
+   - ROE 33.5% (excellent)
+   - Net margin 33.3% (healthy)
+
+   Sentiment:
+   - Analyst consensus: Buy (100% bullish)
+   - Analyst target ₹9,900 (+24% upside)
+
+   Action: BUY
+   Entry Zone: Rs.7,822.8 - Rs.8,062.3
+   Target: Rs.8,780.8 (10% upside)
+   Stop Loss: Rs.7,583.4 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 28.5 (premium). Analyst consensus: Buy (100% bullish).
+
+------------------------------------------------------------
+
+14. PERSISTENT.NS — Persistent Systems Limited
+   Composite: 70.3/100 | Tech: 83/100 | Fund: 60/100 | Sent: 60/100
+   CMP: Rs.5469.6 | Sector: Technology
+
+   Technical View:
+   - EMA 20 > EMA 50 (bullish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=33, +DI > -DI)
+   - Support: Rs.5,235.6 | Resistance: Rs.6,575.4
+
+   Fundamental View:
+   - P/E 49.5 (expensive)
+   - P/B 11.0 (elevated)
+   - ROE 25.0% (excellent)
+   - Revenue growth 23% YoY (strong)
+   - [RED FLAG] High debt (D/E=5.54)
+
+   Sentiment:
+   - Analyst consensus: Buy (63% bullish)
+   - Analyst target ₹5,832 (+7% upside)
+
+   Action: BUY
+   Entry Zone: Rs.5,360.2 - Rs.5,524.3
+   Target: Rs.6,016.6 (10% upside)
+   Stop Loss: Rs.5,196.1 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 > EMA 50 (bullish). P/E 49.5 (expensive). Analyst consensus: Buy (63% bullish).
+
+------------------------------------------------------------
+
+15. BPCL.NS — Bharat Petroleum Corporation Limited
+   Composite: 69.9/100 | Tech: 70/100 | Fund: 73/100 | Sent: 66/100
+   CMP: Rs.308.35 | Sector: Energy
+
+   Technical View:
+   - EMA 20 < EMA 50 (bearish)
+   - Price below 200-SMA
+   - MACD histogram positive
+   - Strong uptrend (ADX=26, +DI > -DI)
+   - Support: Rs.303.1 | Resistance: Rs.391.6
+
+   Fundamental View:
+   - P/E 5.4 (attractively valued)
+   - PEG 0.28 (undervalued vs growth)
+   - P/B 1.4 (reasonable)
+
+   Sentiment:
+   - Analyst consensus: Buy (75% bullish)
+   - Analyst target ₹375 (+22% upside)
+
+   Action: WATCH
+   Entry Zone: Rs.302.2 - Rs.311.4
+   Target: Rs.339.2 (10% upside)
+   Stop Loss: Rs.292.9 (5% risk)
+   Risk-Reward: 1:2.0
+   Holding Period: 5-15 days
+
+   Reasoning:
+   EMA 20 < EMA 50 (bearish). P/E 5.4 (attractively valued). Analyst consensus: Buy (75% bullish).
+
+------------------------------------------------------------
+
+============================================================
+WATCHLIST (Score 55-65, not yet actionable)
+============================================================
+- GAIL.NS: Composite 64.8/100 — EMA 20 > EMA 50 (bullish)
+- PNB.NS: Composite 64.5/100 — EMA 20 > EMA 50 (bullish)
+- ABB.NS: Composite 64.5/100 — EMA 20 > EMA 50 (bullish)
+- INFY.NS: Composite 64.2/100 — EMA 20 > EMA 50 (bullish)
+- TATASTEEL.NS: Composite 64.2/100 — EMA 20 > EMA 50 (bullish)
+- CANBK.NS: Composite 64.2/100 — EMA 20 > EMA 50 (bullish)
+- MUTHOOTFIN.NS: Composite 64.2/100 — EMA 20 > EMA 50 (bullish)
+- PFC.NS: Composite 64.2/100 — EMA 20 > EMA 50 (bullish)
+- SONACOMS.NS: Composite 64.1/100 — EMA 20 > EMA 50 (bullish)
+- TCS.NS: Composite 64.0/100 — EMA 20 > EMA 50 (bullish)
+
+============================================================
+RISK WARNINGS
+============================================================
+- Upcoming events (RBI policy, quarterly earnings) may cause volatility
+- Always use stop losses — no prediction model is 100% accurate
+
+============================================================
+DISCLAIMER
+============================================================
+This analysis is generated by an AI agent for educational and
+informational purposes only. It does NOT constitute financial
+advice. Always do your own research and consult a SEBI-registered
+financial advisor before making investment decisions. Past
+performance does not guarantee future results. Trading in stocks
+involves risk of financial loss.

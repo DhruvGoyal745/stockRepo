@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\dhruvgoyal\source\repos\Autoresearch\autoresearch\stock_agent\optimize_swing.py", line 20, in <module>
+    from backtest_swing import Params, backtest, load_all_history, _CACHE
+  File "C:\Users\dhruvgoyal\source\repos\Autoresearch\autoresearch\stock_agent\backtest_swing.py", line 27, in <module>
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
+                                  ^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'buffer'

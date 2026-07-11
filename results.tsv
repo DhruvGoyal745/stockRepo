@@ -1,0 +1,27 @@
+run	sharpe_ratio	hit_rate	avg_return	status	description
+0	0.297205	0.532110	0.317748	keep	baseline
+1	0.272200	0.527273	0.266688	discard	EMA 10/30 (faster crossover)
+2	0.135202	0.532110	0.148850	discard	boost momentum RSI+ROC points
+3	0.710498	0.550459	0.796242	keep	RSI overbought -8 Volume spike +7 low -4
+4	0.467612	0.532110	0.510837	discard	volume spike +10 low -6 (overshot)
+5	-0.243678	0.467890	-0.283178	discard	ADX threshold 30 uptrend +10
+6	0.438858	0.532110	0.502277	discard	MACD crossover +7 BB squeeze +6
+7	0.466983	0.559633	0.503883	discard	52w high -5 low +5
+8	0.710498	0.550459	0.796242	discard	tech baseline 55 (no change)
+9	0.176304	0.509091	0.208789	discard	RSI period 10
+10	0.684562	0.550459	0.766003	discard	EMA bearish -2 (softer)
+11	0.550313	0.541284	0.577351	discard	MACD negative -8
+12	0.710498	0.550459	0.796242	discard	below 200SMA -10 (no change)
+13	0.074858	0.522936	0.083858	discard	BB lower +8 upper -6 (mean reversion)
+14	0.657470	0.550459	0.742830	discard	EMA bullish +12
+15	0.400078	0.532110	0.437885	discard	ROC weak -6 volume low -2
+16	0.698471	0.523077	0.818400	discard	top 3 picks (concentrated)
+17	0.939949	0.535088	0.636592	keep	hold 5 days instead of 10
+18	1.281496	0.579832	0.724088	keep	hold 3 days
+19	0.660739	0.630252	0.290758	discard	hold 2 days (too short)
+20	1.304343	0.588235	0.724958	keep	RSI overbought -12
+21	1.304343	0.588235	0.724958	discard	RSI overbought -15 (no change)
+22	1.030069	0.554622	0.589111	discard	volume spike +9
+23	1.244887	0.596639	0.698898	discard	BB lower -2 (contrarian)
+24	1.304344	0.588235	0.724959	discard	min tech 40 (no change)
+25	1.165811	0.588235	0.596828	discard	MACD fast 8

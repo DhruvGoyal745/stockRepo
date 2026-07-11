@@ -1,0 +1,160 @@
+"""
+Report generation — produce formatted analysis output.
+"""
+
+import os
+from datetime import datetime
+
+
+def generate_report(picks, watchlist, market_signals, risk_warnings):
+    """
+    Generate a formatted stock analysis report.
+
+    Args:
+        picks: list of dicts with analysis results for top picks
+        watchlist: list of dicts for watchlist stocks
+        market_signals: list of strings describing market conditions
+        risk_warnings: list of risk warning strings
+    Returns:
+        report string
+    """
+    date_str = datetime.now().strftime("%Y-%m-%d %H:%M")
+    market_desc = " | ".join(market_signals[:3]) if market_signals else "N/A"
+
+    lines = []
+    lines.append("=" * 60)
+    lines.append("STOCK MARKET ANALYSIS REPORT — INDIAN MARKETS (NSE)")
+    lines.append(f"Date: {date_str}")
+    lines.append(f"Market Conditions: {market_desc}")
+    lines.append("=" * 60)
+    lines.append("")
+
+    if picks:
+        lines.append("--- TOP PICKS (Ranked by Composite Score) ---")
+        lines.append("")
+
+        for i, pick in enumerate(picks, 1):
+            lines.append(f"{i}. {pick['ticker']} — {pick.get('company_name', 'N/A')}")
+            lines.append(f"   Composite: {pick['composite']}/100 | "
+                         f"Tech: {pick['tech_score']}/100 | "
+                         f"Fund: {pick['fund_score']}/100 | "
+                         f"Sent: {pick['sent_score']}/100")
+            lines.append(f"   CMP: Rs.{pick.get('price', 'N/A')} | "
+                         f"Sector: {pick.get('sector', 'N/A')}")
+            lines.append("")
+
+            # Technical view
+            lines.append("   Technical View:")
+            for sig in pick.get("tech_signals", [])[:4]:
+                lines.append(f"   - {sig}")
+            support = pick.get("support")
+            resistance = pick.get("resistance")
+            if support or resistance:
+                s_str = f"Rs.{support:,.1f}" if support else "N/A"
+                r_str = f"Rs.{resistance:,.1f}" if resistance else "N/A"
+                lines.append(f"   - Support: {s_str} | Resistance: {r_str}")
+            lines.append("")
+
+            # Fundamental view
+            lines.append("   Fundamental View:")
+            for sig in pick.get("fund_signals", [])[:4]:
+                lines.append(f"   - {sig}")
+            red_flags = pick.get("red_flags", [])
+            if red_flags:
+                for flag in red_flags:
+                    lines.append(f"   - [RED FLAG] {flag}")
+            lines.append("")
+
+            # Sentiment
+            lines.append("   Sentiment:")
+            for sig in pick.get("sent_signals", [])[:3]:
+                lines.append(f"   - {sig}")
+            lines.append("")
+
+            # Action and levels
+            action = "BUY" if pick["composite"] >= 70 else "WATCH"
+            lines.append(f"   Action: {action}")
+
+            price = pick.get("price")
+            if price and isinstance(price, (int, float)):
+                target = price * 1.10  # 10% target
+                stop_loss = price * 0.95  # 5% stop loss
+                rr = (target - price) / (price - stop_loss) if price > stop_loss else 0
+                lines.append(f"   Entry Zone: Rs.{price * 0.98:,.1f} - Rs.{price * 1.01:,.1f}")
+                lines.append(f"   Target: Rs.{target:,.1f} ({10:.0f}% upside)")
+                lines.append(f"   Stop Loss: Rs.{stop_loss:,.1f} ({5:.0f}% risk)")
+                lines.append(f"   Risk-Reward: 1:{rr:.1f}")
+                lines.append(f"   Holding Period: 5-15 days")
+
+            lines.append("")
+            # Reasoning
+            lines.append(f"   Reasoning:")
+            thesis = _build_thesis(pick)
+            lines.append(f"   {thesis}")
+            lines.append("")
+            lines.append("-" * 60)
+            lines.append("")
+    else:
+        lines.append("No stocks currently meet the criteria for a BUY recommendation.")
+        lines.append("Market conditions may be unfavorable or no strong setups found.")
+        lines.append("")
+
+    # Watchlist
+    lines.append("=" * 60)
+    lines.append("WATCHLIST (Score 55-65, not yet actionable)")
+    lines.append("=" * 60)
+    if watchlist:
+        for w in watchlist[:10]:
+            lines.append(f"- {w['ticker']}: Composite {w['composite']}/100 — "
+                         f"{w.get('reason', 'Approaching buy zone')}")
+    else:
+        lines.append("- No stocks on watchlist currently.")
+    lines.append("")
+
+    # Risk warnings
+    lines.append("=" * 60)
+    lines.append("RISK WARNINGS")
+    lines.append("=" * 60)
+    for warning in risk_warnings:
+        lines.append(f"- {warning}")
+    if not risk_warnings:
+        lines.append("- No specific warnings at this time.")
+    lines.append("")
+
+    # Disclaimer
+    lines.append("=" * 60)
+    lines.append("DISCLAIMER")
+    lines.append("=" * 60)
+    lines.append("This analysis is generated by an AI agent for educational and")
+    lines.append("informational purposes only. It does NOT constitute financial")
+    lines.append("advice. Always do your own research and consult a SEBI-registered")
+    lines.append("financial advisor before making investment decisions. Past")
+    lines.append("performance does not guarantee future results. Trading in stocks")
+    lines.append("involves risk of financial loss.")
+    lines.append("")
+
+    return "\n".join(lines)
+
+
+def _build_thesis(pick):
+    """Build a short thesis from the signals."""
+    parts = []
+    if pick.get("tech_signals"):
+        parts.append(pick["tech_signals"][0])
+    if pick.get("fund_signals"):
+        parts.append(pick["fund_signals"][0])
+    if pick.get("sent_signals"):
+        parts.append(pick["sent_signals"][0])
+    if parts:
+        return ". ".join(parts) + "."
+    return "Multiple indicators aligning for a potential upside move."
+
+
+def save_report(report_text, reports_dir="reports"):
+    """Save report to reports/ directory. Returns the file path."""
+    os.makedirs(reports_dir, exist_ok=True)
+    date_str = datetime.now().strftime("%Y-%m-%d")
+    filepath = os.path.join(reports_dir, f"{date_str}_analysis.txt")
+    with open(filepath, "w", encoding="utf-8") as f:
+        f.write(report_text)
+    return filepath

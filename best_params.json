@@ -1,0 +1,43 @@
+{
+  "fit": 1.2893,
+  "params": {
+    "min_price": 30.0,
+    "min_turnover_cr": 10.8,
+    "ma200_min_rise_pct": 1.311,
+    "breakout_pct_of_52wh": 95.374,
+    "breakout_vol_ratio": 1.915,
+    "pullback_rsi_low": 40.0,
+    "pullback_rsi_high": 55.0,
+    "pullback_max_above_ema20_pct": 5.0,
+    "pullback_min_pct_of_52wh": 80.0,
+    "bounce_rsi_low": 35.0,
+    "bounce_rsi_high": 50.0,
+    "bounce_min_pct_of_52wh": 75.0,
+    "atr_period": 14,
+    "stop_atr_mult": 2.886,
+    "target_atr_mult": 4.567,
+    "timeout_days": 25,
+    "top_n": 3,
+    "w_mom": 0.26,
+    "w_rs60": 0.251,
+    "w_rs20": 0.31,
+    "w_setup": 0.179,
+    "setup_w_breakout": 1.0,
+    "setup_w_pullback": 0.85,
+    "setup_w_bounce": 0.7
+  },
+  "metrics": {
+    "trades": 184,
+    "hit_rate_pct": 60.33,
+    "avg_return_pct": 4.614,
+    "win_avg_pct": 14.079,
+    "loss_avg_pct": -9.777,
+    "expectancy_pct": 4.614,
+    "sharpe_like": 0.33,
+    "max_drawdown_pct": -62.19,
+    "final_equity_x": 766.88,
+    "stop_count": 44,
+    "target_count": 62,
+    "timeout_count": 78
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "cash": 50199.09,
+  "starting_cash": 1180000,
+  "positions": {
+    "OFSS.NS": {
+      "qty": 18,
+      "avg_price": 8087.0,
+      "entry_date": "2026-04-22",
+      "entry_composite": 85.0
+    },
+    "ADANIENT.NS": {
+      "qty": 66,
+      "avg_price": 2256.2,
+      "entry_date": "2026-04-22",
+      "entry_composite": 77.2
+    },
+    "TRENT.NS": {
+      "qty": 34,
+      "avg_price": 4314.7,
+      "entry_date": "2026-04-23",
+      "entry_composite": 79.5
+    },
+    "DRREDDY.NS": {
+      "qty": 115,
+      "avg_price": 1299.0,
+      "entry_date": "2026-04-23",
+      "entry_composite": 75.6
+    },
+    "BSE.NS": {
+      "qty": 18,
+      "avg_price": 3425.2,
+      "entry_date": "2026-04-24",
+      "entry_composite": 66.0
+    },
+    "HFCL.NS": {
+      "qty": 718,
+      "avg_price": 116.03,
+      "entry_date": "2026-05-03",
+      "entry_composite": 80.0
+    },
+    "ONGC.NS": {
+      "qty": 618,
+      "avg_price": 299.65,
+      "entry_date": "2026-05-15",
+      "entry_composite": 77.8
+    },
+    "ADANIPORTS.NS": {
+      "qty": 103,
+      "avg_price": 1798.3,
+      "entry_date": "2026-05-15",
+      "entry_composite": 73.9
+    }
+  },
+  "trade_history": [
+    {
+      "ticker": "ICICIBANK.NS",
+      "action": "SELL",
+      "qty": 109,
+      "price": 1351.1,
+      "proceeds": 147269.9,
+      "cost_basis": 149373.6,
+      "pnl": -2103.7,
+      "pnl_pct": -1.41,
+      "reason": "Forced rebalance: negative P&L",
+      "entry_date": "2026-04-22",
+      "exit_date": "2026-04-23",
+      "days_held": 1
+    },
+    {
+      "ticker": "VEDL.NS",
+      "action": "SELL",
+      "qty": 197,
+      "price": 741.5,
+      "proceeds": 146075.5,
+      "cost_basis": 149434.35,
+      "pnl": -3358.85,
+      "pnl_pct": -2.25,
+      "reason": "Forced rebalance: negative P&L",
+      "entry_date": "2026-04-22",
+      "exit_date": "2026-04-23",
+      "days_held": 1
+    },
+    {
+      "ticker": "ABB.NS",
+      "action": "SELL",
+      "qty": 19,
+      "price": 7563.0,
+      "proceeds": 143697.0,
+      "cost_basis": 143963.0,
+      "pnl": -266.0,
+      "pnl_pct": -0.18,
+      "reason": "Forced rebalance: negative P&L",
+      "entry_date": "2026-04-22",
+      "exit_date": "2026-04-23",
+      "days_held": 1
+    },
+    {
+      "ticker": "MOTHERSON.NS",
+      "action": "SELL",
+      "qty": 773,
+      "price": 127.77,
+      "proceeds": 98766.21,
+      "cost_basis": 101850.48,
+      "pnl": -3084.27,
+      "pnl_pct": -3.03,
+      "reason": "Forced rebalance: negative P&L",
+      "entry_date": "2026-04-22",
+      "exit_date": "2026-04-23",
+      "days_held": 1
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "action": "SELL",
+      "qty": 71,
+      "price": 1263.4,
+      "proceeds": 89701.4,
+      "cost_basis": 95928.1,
+      "pnl": -6226.7,
+      "pnl_pct": -6.49,
+      "reason": "Score degraded (composite=53.5, tech=27)",
+      "entry_date": "2026-04-23",
+      "exit_date": "2026-05-03",
+      "days_held": 10
+    },
+    {
+      "ticker": "AUBANK.NS",
+      "action": "SELL",
+      "qty": 116,
+      "price": 1006.9,
+      "proceeds": 116800.4,
+      "cost_basis": 121881.2,
+      "pnl": -5080.8,
+      "pnl_pct": -4.17,
+      "reason": "Score degraded (composite=50.4, tech=42)",
+      "entry_date": "2026-04-24",
+      "exit_date": "2026-05-05",
+      "days_held": 11
+    },
+    {
+      "ticker": "NESTLEIND.NS",
+      "action": "SELL",
+      "qty": 107,
+      "price": 1429.9,
+      "proceeds": 152999.3,
+      "cost_basis": 149479.0,
+      "pnl": 3520.3,
+      "pnl_pct": 2.36,
+      "reason": "Score degraded (composite=53.5, tech=60)",
+      "entry_date": "2026-04-22",
+      "exit_date": "2026-05-15",
+      "days_held": 23
+    },
+    {
+      "ticker": "LUPIN.NS",
+      "action": "SELL",
+      "qty": 63,
+      "price": 2278.9,
+      "proceeds": 143570.7,
+      "cost_basis": 148755.6,
+      "pnl": -5184.9,
+      "pnl_pct": -3.49,
+      "reason": "Score degraded (composite=54.5, tech=37)",
+      "entry_date": "2026-04-23",
+      "exit_date": "2026-05-15",
+      "days_held": 22
+    },
+    {
+      "ticker": "FINCABLES.NS",
+      "action": "SELL",
+      "qty": 105,
+      "price": 1053.1,
+      "proceeds": 110575.5,
+      "cost_basis": 112659.75,
+      "pnl": -2084.25,
+      "pnl_pct": -1.85,
+      "reason": "Score degraded (composite=53.3, tech=45)",
+      "entry_date": "2026-05-05",
+      "exit_date": "2026-05-15",
+      "days_held": 10
+    }
+  ],
+  "daily_values": [
+    {
+      "date": "2026-04-22",
+      "value": 1000149.35
+    },
+    {
+      "date": "2026-04-23",
+      "value": 1000539.07
+    },
+    {
+      "date": "2026-04-24",
+      "value": 1000421.18
+    },
+    {
+      "date": "2026-05-03",
+      "value": 1204389.38
+    },
+    {
+      "date": "2026-05-05",
+      "value": 1217594.5299999998
+    },
+    {
+      "date": "2026-05-15",
+      "value": 1234811.6900000002
+    }
+  ],
+  "created": "2026-04-22 14:40",
+  "last_updated": "2026-05-15 15:06"
+}

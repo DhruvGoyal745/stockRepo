@@ -1,0 +1,79 @@
+Downloading 1500-day history for 278 tickers + index...
+  50/278 loaded (20s)
+  100/278 loaded (31s)
+$GMRINFRA.NS: possibly delisted; no price data found  (period=1500d) (Yahoo error = "No data found, symbol may be delisted")
+$L&TFH.NS: possibly delisted; no price data found  (period=1500d) (Yahoo error = "No data found, symbol may be delisted")
+  150/278 loaded (45s)
+$PEL.NS: possibly delisted; no price data found  (period=1500d) (Yahoo error = "No data found, symbol may be delisted")
+  200/278 loaded (56s)
+$HBLPOWER.NS: possibly delisted; no price data found  (period=1500d) (Yahoo error = "No data found, symbol may be delisted")
+$IDFC.NS: possibly delisted; no price data found  (period=1500d) (Yahoo error = "No data found, symbol may be delisted")
+  250/278 loaded (70s)
+$SWANENERGY.NS: possibly delisted; no price data found  (period=1500d) (Yahoo error = "No data found, symbol may be delisted")
+Downloaded 270 tickers (6 failed) in 78s
+Cached to _pricedata_cache_1500d.pkl
+
+Cached 270 tickers
+
+Running 15 random-search trials (rebal=20d)...
+
+  #    fit  trades   hit%   avg%  sharpe    mdd%    eqX  params (key)
+--------------------------------------------------------------------------------------------------------------
+  1   0.73     186   55.9  +2.89   0.269   -65.2  71.83  stop=2.279 tgt=3.418 to=22d topN=3 ma200rise=0.446 liq=18.167cr w=(0.228,0.455,0.102,0.215)
+  2   0.26     366   51.6  +1.39   0.152   -93.2  35.49  stop=2.011 tgt=3.017 to=17d topN=6 ma200rise=0.839 liq=17.778cr w=(0.442,0.18,0.217,0.161)
+  3   0.54     124   46.8  +2.17   0.215   -47.5   8.04  stop=1.431 tgt=4.172 to=11d topN=2 ma200rise=0.76 liq=7.497cr w=(0.135,0.327,0.108,0.43)
+  4   0.12     367   38.1  +0.74   0.098   -88.3   5.54  stop=1.158 tgt=2.526 to=28d topN=6 ma200rise=0.385 liq=16.142cr w=(0.336,0.3,0.24,0.124)
+  5   0.38     245   48.6  +1.88   0.182   -79.4  28.45  stop=1.907 tgt=4.419 to=15d topN=4 ma200rise=0.711 liq=14.62cr w=(0.151,0.414,0.277,0.159)
+  6   0.40     184   54.9  +1.88   0.196   -83.4  13.47  stop=1.925 tgt=2.445 to=40d topN=3 ma200rise=1.369 liq=6.894cr w=(0.186,0.372,0.237,0.204)
+  7   1.29     184   60.3  +4.61   0.330   -62.2 766.88  stop=2.886 tgt=4.567 to=25d topN=3 ma200rise=1.311 liq=10.8cr w=(0.26,0.251,0.31,0.179)
+  8   1.07     243   54.7  +4.29   0.342   -74.8 4784.46  stop=2.169 tgt=4.642 to=30d topN=4 ma200rise=0.439 liq=4.545cr w=(0.138,0.167,0.314,0.38)
+  9   0.26     354   48.9  +1.43   0.153   -95.3  34.02  stop=1.844 tgt=2.766 to=29d topN=6 ma200rise=1.992 liq=17.633cr w=(0.103,0.38,0.283,0.233)
+ 10   0.40     244   52.5  +1.82   0.204   -71.7  32.83  stop=1.534 tgt=3.743 to=12d topN=4 ma200rise=0.87 liq=17.889cr w=(0.208,0.304,0.114,0.374)
+ 11   0.99     367   58.6  +4.15   0.311   -85.3 141825.97  stop=2.741 tgt=4.112 to=37d topN=6 ma200rise=0.398 liq=19.209cr w=(0.331,0.33,0.183,0.156)
+ 12   0.15     184   37.5  +0.91   0.110   -82.5   2.92  stop=1.224 tgt=2.77 to=24d topN=3 ma200rise=0.116 liq=4.456cr w=(0.278,0.121,0.299,0.301)
+ 13   0.19     185   34.6  +1.20   0.129   -83.2   4.30  stop=1.257 tgt=3.163 to=40d topN=3 ma200rise=0.53 liq=6.601cr w=(0.32,0.397,0.122,0.161)
+ 14   0.95     368   60.9  +3.94   0.311   -88.5 89962.98  stop=2.99 tgt=3.775 to=33d topN=6 ma200rise=0.903 liq=3.358cr w=(0.319,0.332,0.053,0.296)
+ 15   0.17     247   50.6  +0.74   0.128   -49.7   4.12  stop=1.118 tgt=1.736 to=7d topN=4 ma200rise=0.142 liq=6.642cr w=(0.14,0.434,0.229,0.197)
+
+Finished 15 trials in 2003s
+
+====================================================================================================
+TOP 5 PARAMETER SETS BY FITNESS
+====================================================================================================
+
+#1  fit=1.2893
+   trades=184  hit_rate=60.3%  avg=+4.61%  sharpe=0.330  mdd=-62.2%  final_eq=766.88x
+   stop=2.886  target=4.567  timeout=25d  top_n=3
+   liquidity=10.8cr  ma200_rise=1.311%  breakout(52wH=95.374, vol=1.915x)
+   weights: mom=0.26 rs60=0.251 rs20=0.31 setup=0.179
+   exits: STOP=44  TARGET=62  TIMEOUT=78
+
+#2  fit=1.0676
+   trades=243  hit_rate=54.7%  avg=+4.29%  sharpe=0.342  mdd=-74.8%  final_eq=4784.46x
+   stop=2.169  target=4.642  timeout=30d  top_n=4
+   liquidity=4.545cr  ma200_rise=0.439%  breakout(52wH=98.985, vol=1.51x)
+   weights: mom=0.138 rs60=0.167 rs20=0.314 setup=0.38
+   exits: STOP=92  TARGET=79  TIMEOUT=72
+
+#3  fit=0.9939
+   trades=367  hit_rate=58.6%  avg=+4.15%  sharpe=0.311  mdd=-85.3%  final_eq=141825.97x
+   stop=2.741  target=4.112  timeout=37d  top_n=6
+   liquidity=19.209cr  ma200_rise=0.398%  breakout(52wH=95.243, vol=1.162x)
+   weights: mom=0.331 rs60=0.33 rs20=0.183 setup=0.156
+   exits: STOP=124  TARGET=158  TIMEOUT=85
+
+#4  fit=0.9487
+   trades=368  hit_rate=60.9%  avg=+3.94%  sharpe=0.311  mdd=-88.5%  final_eq=89962.98x
+   stop=2.99  target=3.775  timeout=33d  top_n=6
+   liquidity=3.358cr  ma200_rise=0.903%  breakout(52wH=94.487, vol=1.064x)
+   weights: mom=0.319 rs60=0.332 rs20=0.053 setup=0.296
+   exits: STOP=101  TARGET=156  TIMEOUT=111
+
+#5  fit=0.7261
+   trades=186  hit_rate=55.9%  avg=+2.89%  sharpe=0.269  mdd=-65.2%  final_eq=71.83x
+   stop=2.279  target=3.418  timeout=22d  top_n=3
+   liquidity=18.167cr  ma200_rise=0.446%  breakout(52wH=97.419, vol=1.677x)
+   weights: mom=0.228 rs60=0.455 rs20=0.102 setup=0.215
+   exits: STOP=58  TARGET=74  TIMEOUT=54
+
+Best params saved to best_params.json
